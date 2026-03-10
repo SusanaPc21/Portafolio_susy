@@ -1,6 +1,6 @@
-# Mi Portafolio de Technolochicas PRO
+# Mi Portafolio 
 
-Este portafolio es desarrollado para poner en práctica las habilidades obtenidas dentro del bootcamp de desarrollo frontend.
+Este portafolio es desarrollado para mostrar mis habilidades y proyectos.
 Fue desarrollado con HTML, CSS Y JS con el uso de framework Boorstrap utilizando animaciones de bibliotecas externas.
 
 [Proyecto en linea] (https://susey21.netlify.app/)
@@ -22,7 +22,8 @@ Fue desarrollado con HTML, CSS Y JS con el uso de framework Boorstrap utilizando
 
 Ocupamos bibliotecas extra.
 
-Creado por Susana en el bootcamp de Technolochicas PRO.
+Creado por Susana Pacheco Ortiz.
+
 
 
 
